@@ -2,6 +2,7 @@ import NavigationHeader from "@/components/navigation-header";
 import HeroSection from "@/components/hero-section";
 import AIFeaturesSection from "@/components/ai-features-section";
 import FeaturedSpacesSection from "@/components/featured-spaces-section";
+import ServicesSection from "@/components/services-section";
 import AnalyticsDashboard from "@/components/analytics-dashboard";
 import AIAssistantChat from "@/components/ai-assistant-chat";
 import CTASection from "@/components/cta-section";
@@ -18,6 +19,7 @@ export default function Home() {
       <HeroSection />
       <AIFeaturesSection />
       <FeaturedSpacesSection />
+      <ServicesSection />
       <AnalyticsDashboard />
       <AIAssistantChat />
       <CTASection />

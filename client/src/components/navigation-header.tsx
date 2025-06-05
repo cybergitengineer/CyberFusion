@@ -19,9 +19,10 @@ export default function NavigationHeader() {
           </div>
           
           <div className="hidden md:flex items-center space-x-8">
-            <a href="#spaces" className="hover:text-cyan-400 transition-colors">Spaces</a>
-            <a href="#ai-features" className="hover:text-cyan-400 transition-colors">AI Features</a>
-            <a href="#analytics" className="hover:text-cyan-400 transition-colors">Analytics</a>
+            <a href="#spaces" className="hover:text-cyan-400 transition-colors">SOC Centers</a>
+            <a href="#ai-features" className="hover:text-cyan-400 transition-colors">Security Features</a>
+            <a href="#analytics" className="hover:text-cyan-400 transition-colors">Threat Analytics</a>
+            <a href="#services" className="hover:text-cyan-400 transition-colors">Services</a>
             <a href="#enterprise" className="hover:text-cyan-400 transition-colors">Enterprise</a>
           </div>
 
@@ -47,9 +48,10 @@ export default function NavigationHeader() {
         {isMobileMenuOpen && (
           <div className="md:hidden border-t border-gray-600 pt-4 pb-6">
             <div className="flex flex-col space-y-4">
-              <a href="#spaces" className="hover:text-cyan-400 transition-colors">Spaces</a>
-              <a href="#ai-features" className="hover:text-cyan-400 transition-colors">AI Features</a>
-              <a href="#analytics" className="hover:text-cyan-400 transition-colors">Analytics</a>
+              <a href="#spaces" className="hover:text-cyan-400 transition-colors">SOC Centers</a>
+              <a href="#ai-features" className="hover:text-cyan-400 transition-colors">Security Features</a>
+              <a href="#services" className="hover:text-cyan-400 transition-colors">Services</a>
+              <a href="#analytics" className="hover:text-cyan-400 transition-colors">Threat Analytics</a>
               <a href="#enterprise" className="hover:text-cyan-400 transition-colors">Enterprise</a>
               <Button variant="ghost" className="justify-start hover:text-cyan-400">
                 Sign In

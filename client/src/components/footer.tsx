@@ -31,7 +31,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-gray-300 mb-6 max-w-md">
-              Revolutionizing workspace booking with AI-powered recommendations, predictive analytics, and seamless automation.
+              Leading cybersecurity workspace solutions with secure SOC centers, penetration testing labs, incident response facilities, and compliance-ready environments.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="w-10 h-10 cyber-card flex items-center justify-center hover:bg-cyan-400/20 transition-colors">
@@ -47,12 +47,12 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-bold mb-4">AI Features</h4>
+            <h4 className="font-bold mb-4">Security Services</h4>
             <ul className="space-y-2 text-sm text-gray-300">
-              {aiFeatures.map((feature, index) => (
+              {securityServices.map((service, index) => (
                 <li key={index}>
                   <a href="#" className="hover:text-cyan-400 transition-colors">
-                    {feature}
+                    {service}
                   </a>
                 </li>
               ))}
