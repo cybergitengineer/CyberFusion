@@ -1,21 +1,20 @@
-import { Box } from "lucide-react";
-import { SiTwitter, SiLinkedin, SiGithub } from "react-icons/si";
+import { Box, Twitter, Linkedin, Github } from "lucide-react";
 
 export default function Footer() {
-  const aiFeatures = [
-    "Smart Recommendations",
-    "Predictive Analytics", 
-    "Voice Commands",
-    "Virtual Tours",
-    "AI Assistant"
+  const securityServices = [
+    "SOC Operations",
+    "Penetration Testing", 
+    "Incident Response",
+    "Threat Intelligence",
+    "Compliance Auditing"
   ];
 
   const enterpriseFeatures = [
-    "Custom Solutions",
-    "API Integration",
-    "White Label",
-    "24/7 Support",
-    "SLA Options"
+    "Zero-Trust Architecture",
+    "SIEM Integration",
+    "Custom Security Policies",
+    "24/7 SOC Support",
+    "Compliance SLA"
   ];
 
   return (
@@ -36,13 +35,13 @@ export default function Footer() {
             </p>
             <div className="flex space-x-4">
               <a href="#" className="w-10 h-10 cyber-card flex items-center justify-center hover:bg-cyan-400/20 transition-colors">
-                <SiTwitter className="w-5 h-5 text-cyan-400" />
+                <Twitter className="w-5 h-5 text-cyan-400" />
               </a>
               <a href="#" className="w-10 h-10 cyber-card flex items-center justify-center hover:bg-cyan-400/20 transition-colors">
-                <SiLinkedin className="w-5 h-5 text-cyan-400" />
+                <Linkedin className="w-5 h-5 text-cyan-400" />
               </a>
               <a href="#" className="w-10 h-10 cyber-card flex items-center justify-center hover:bg-cyan-400/20 transition-colors">
-                <SiGithub className="w-5 h-5 text-cyan-400" />
+                <Github className="w-5 h-5 text-cyan-400" />
               </a>
             </div>
           </div>

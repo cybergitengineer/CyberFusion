@@ -47,14 +47,14 @@ export default function HeroSection() {
         <div className="slide-up">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
             <span className="bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600 bg-clip-text text-transparent">
-              AI-Powered
+              Cybersecurity
             </span><br />
             <span>Workspace Solutions</span>
           </h1>
           
           <p className="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
-            Experience the future of workspace booking with intelligent room recommendations, 
-            predictive analytics, and seamless automation.
+            Secure, intelligent workspace booking for SOC centers, penetration testing labs, 
+            compliance suites, and cybersecurity training facilities.
           </p>
 
           {/* AI-Powered Search Bar */}
@@ -95,17 +95,25 @@ export default function HeroSection() {
                   variant="ghost"
                   size="sm"
                   className="px-3 py-1 bg-cyan-400/20 text-cyan-400 rounded-full text-sm hover:bg-cyan-400/30 transition-colors"
-                  onClick={() => setSearchQuery("Creative meeting room for 8 people")}
+                  onClick={() => setSearchQuery("SOC command center for 12 analysts")}
                 >
-                  Creative meeting room for 8 people
+                  SOC command center for 12 analysts
                 </Button>
                 <Button
                   variant="ghost"
                   size="sm"
                   className="px-3 py-1 bg-purple-500/20 text-purple-400 rounded-full text-sm hover:bg-purple-500/30 transition-colors"
-                  onClick={() => setSearchQuery("Quiet focus space with tech setup")}
+                  onClick={() => setSearchQuery("Penetration testing lab with isolation")}
                 >
-                  Quiet focus space with tech setup
+                  Penetration testing lab with isolation
+                </Button>
+                <Button
+                  variant="ghost"
+                  size="sm"
+                  className="px-3 py-1 bg-red-500/20 text-red-400 rounded-full text-sm hover:bg-red-500/30 transition-colors"
+                  onClick={() => setSearchQuery("Incident response war room")}
+                >
+                  Incident response war room
                 </Button>
               </div>
             </div>

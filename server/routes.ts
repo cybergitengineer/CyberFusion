@@ -245,7 +245,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
       const spaces = await storage.getAllSpaces();
       const context = {
         availableSpaces: spaces.length,
-        spaceTypes: [...new Set(spaces.map(s => s.type))]
+        spaceTypes: Array.from(new Set(spaces.map(s => s.type)))
       };
 
       const chatResponse = await aiService.processChatMessage(message, userId, context);
