@@ -1,0 +1,227 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 240 10% 3.9%; /* #0F0F23 - dark navy */
+  --foreground: 0 0% 98%; /* white */
+  --muted: 240 3.7% 15.9%; /* #1A1A2E - dark blue */
+  --muted-foreground: 240 5% 64.9%; /* gray-300 */
+  --popover: 240 10% 3.9%; /* dark navy */
+  --popover-foreground: 0 0% 98%; /* white */
+  --card: 240 10% 3.9%; /* dark navy */
+  --card-foreground: 0 0% 98%; /* white */
+  --border: 240 3.7% 15.9%; /* dark blue */
+  --input: 240 3.7% 15.9%; /* dark blue */
+  --primary: 195 100% 50%; /* #00F5FF - cyber blue */
+  --primary-foreground: 211 100% 99%; /* white */
+  --secondary: 240 3.7% 15.9%; /* dark blue */
+  --secondary-foreground: 0 0% 98%; /* white */
+  --accent: 240 3.7% 15.9%; /* dark blue */
+  --accent-foreground: 0 0% 98%; /* white */
+  --destructive: 0 84.2% 60.2%; /* red */
+  --destructive-foreground: 60 9.1% 97.8%; /* white */
+  --ring: 195 100% 50%; /* cyber blue */
+  --radius: 0.5rem;
+
+  /* Custom cyber colors */
+  --cyber-blue: 195 100% 50%; /* #00F5FF */
+  --cyber-purple: 267 84% 71%; /* #8B5CF6 */
+  --cyber-coral: 0 73% 70%; /* #FF6B6B */
+  --dark-navy: 240 35% 8%; /* #0F0F23 */
+  --dark-blue: 240 25% 14%; /* #1A1A2E */
+  --slate-dark: 240 20% 18%; /* #16213E */
+}
+
+.dark {
+  --background: 240 10% 3.9%; /* #0F0F23 */
+  --foreground: 0 0% 98%; /* white */
+  --muted: 240 3.7% 15.9%; /* #1A1A2E */
+  --muted-foreground: 240 5% 64.9%; /* gray-300 */
+  --popover: 240 10% 3.9%; /* dark navy */
+  --popover-foreground: 0 0% 98%; /* white */
+  --card: 240 10% 3.9%; /* dark navy */
+  --card-foreground: 0 0% 98%; /* white */
+  --border: 240 3.7% 15.9%; /* dark blue */
+  --input: 240 3.7% 15.9%; /* dark blue */
+  --primary: 195 100% 50%; /* cyber blue */
+  --primary-foreground: 211 100% 99%; /* white */
+  --secondary: 240 3.7% 15.9%; /* dark blue */
+  --secondary-foreground: 0 0% 98%; /* white */
+  --accent: 240 3.7% 15.9%; /* dark blue */
+  --accent-foreground: 0 0% 98%; /* white */
+  --destructive: 0 62.8% 30.6%; /* red */
+  --destructive-foreground: 0 0% 98%; /* white */
+  --ring: 240 4.9% 83.9%; /* light gray */
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+    background: hsl(var(--dark-navy));
+    color: hsl(var(--foreground));
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .glassmorphism {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .gradient-mesh {
+    background: radial-gradient(circle at 20% 80%, rgba(139, 92, 246, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(0, 245, 255, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(255, 107, 107, 0.2) 0%, transparent 50%);
+  }
+
+  .cyber-button {
+    @apply px-6 py-3 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-xl font-medium text-white;
+    @apply hover:shadow-lg hover:shadow-cyan-400/25 transition-all duration-300;
+    @apply active:scale-95;
+  }
+
+  .cyber-button-secondary {
+    @apply px-6 py-3 glassmorphism rounded-xl font-medium text-white;
+    @apply hover:bg-white/20 transition-all duration-300;
+    @apply active:scale-95;
+  }
+
+  .cyber-input {
+    @apply w-full px-4 py-3 bg-slate-800/50 border border-gray-600 rounded-xl;
+    @apply focus:border-cyan-400 focus:outline-none text-white placeholder-gray-400;
+    @apply transition-colors duration-300;
+  }
+
+  .cyber-card {
+    @apply glassmorphism rounded-2xl p-6;
+    @apply hover:shadow-2xl hover:shadow-cyan-400/10 transition-all duration-300;
+    @apply group;
+  }
+
+  .cyber-glow {
+    box-shadow: 0 0 20px rgba(0, 245, 255, 0.5);
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+
+  .floating-element {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .slide-up {
+    animation: slideUp 0.5s ease-out;
+  }
+}
+
+@layer utilities {
+  .text-cyber-blue {
+    color: hsl(var(--cyber-blue));
+  }
+
+  .text-cyber-purple {
+    color: hsl(var(--cyber-purple));
+  }
+
+  .text-cyber-coral {
+    color: hsl(var(--cyber-coral));
+  }
+
+  .bg-cyber-blue {
+    background-color: hsl(var(--cyber-blue));
+  }
+
+  .bg-cyber-purple {
+    background-color: hsl(var(--cyber-purple));
+  }
+
+  .bg-cyber-coral {
+    background-color: hsl(var(--cyber-coral));
+  }
+
+  .bg-dark-navy {
+    background-color: hsl(var(--dark-navy));
+  }
+
+  .bg-dark-blue {
+    background-color: hsl(var(--dark-blue));
+  }
+
+  .bg-slate-dark {
+    background-color: hsl(var(--slate-dark));
+  }
+
+  .border-cyber-blue {
+    border-color: hsl(var(--cyber-blue));
+  }
+
+  .border-cyber-purple {
+    border-color: hsl(var(--cyber-purple));
+  }
+
+  .border-cyber-coral {
+    border-color: hsl(var(--cyber-coral));
+  }
+}
+
+@keyframes float {
+  0%, 100% { 
+    transform: translateY(0px); 
+  }
+  50% { 
+    transform: translateY(-20px); 
+  }
+}
+
+@keyframes glow {
+  from { 
+    box-shadow: 0 0 20px rgba(0, 245, 255, 0.5); 
+  }
+  to { 
+    box-shadow: 0 0 30px rgba(0, 245, 255, 0.8); 
+  }
+}
+
+@keyframes slideUp {
+  from { 
+    opacity: 0; 
+    transform: translateY(30px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--dark-blue));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--cyber-blue));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--cyber-purple));
+}
+
+/* Selection color */
+::selection {
+  background: hsl(var(--cyber-blue) / 0.3);
+  color: hsl(var(--foreground));
+}
