@@ -66,55 +66,79 @@ export class MemStorage implements IStorage {
   }
 
   private initializeData() {
-    // Initialize with some sample spaces
+    // Initialize with cybersecurity workspace spaces
     const sampleSpaces: InsertSpace[] = [
       {
-        name: "Neural Conference Room",
-        description: "AI-enhanced meeting space with smart displays and voice control",
-        type: "conference",
-        capacity: 10,
-        hourlyRate: "120.00",
-        amenities: ["smart-whiteboard", "4k-projector", "ai-assistant", "wireless-charging"],
-        location: "Building A, Floor 3",
-        imageUrl: "https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+        name: "SOC Command Center",
+        description: "Security Operations Center with 24/7 monitoring capabilities and advanced threat detection",
+        type: "security-operations",
+        capacity: 12,
+        hourlyRate: "250.00",
+        amenities: ["multi-monitor-setup", "secure-communications", "threat-intelligence", "incident-response"],
+        location: "Secure Floor 5, Building Alpha",
+        imageUrl: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         isAvailable: true,
-        features: ["voice-control", "smart-lighting", "climate-control", "noise-cancellation"]
+        features: ["24x7-monitoring", "zero-trust-network", "encrypted-communications", "biometric-access"]
       },
       {
-        name: "Quantum Workspace",
-        description: "Open collaborative space with adaptive lighting and climate control",
-        type: "open-space",
-        capacity: 20,
-        hourlyRate: "85.00",
-        amenities: ["adaptive-lighting", "collaboration-tools", "standing-desks", "phone-booths"],
-        location: "Building B, Floor 2",
-        imageUrl: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+        name: "Penetration Testing Lab",
+        description: "Isolated environment for ethical hacking and vulnerability assessments",
+        type: "testing-lab",
+        capacity: 6,
+        hourlyRate: "180.00",
+        amenities: ["isolated-network", "testing-tools", "virtual-machines", "secure-sandbox"],
+        location: "Isolation Wing, Building Beta",
+        imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         isAvailable: true,
-        features: ["open-layout", "natural-light", "ergonomic-furniture", "meditation-zone"]
+        features: ["air-gapped", "kali-linux", "metasploit", "burp-suite"]
       },
       {
-        name: "Metaverse Hub",
-        description: "VR-enabled space for immersive meetings and presentations",
-        type: "vr-room",
+        name: "Incident Response War Room",
+        description: "Crisis management center for coordinating cybersecurity incident response",
+        type: "crisis-management",
+        capacity: 15,
+        hourlyRate: "300.00",
+        amenities: ["crisis-comms", "decision-support", "threat-mapping", "real-time-analytics"],
+        location: "Emergency Floor 7, Building Alpha",
+        imageUrl: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+        isAvailable: true,
+        features: ["secure-video-conf", "threat-visualization", "encrypted-storage", "backup-power"]
+      },
+      {
+        name: "Compliance Audit Suite",
+        description: "Secure meeting space for regulatory compliance reviews and audits",
+        type: "compliance",
         capacity: 8,
-        hourlyRate: "150.00",
-        amenities: ["vr-headsets", "haptic-feedback", "spatial-audio", "motion-tracking"],
-        location: "Building C, Floor 4",
-        imageUrl: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+        hourlyRate: "200.00",
+        amenities: ["document-security", "audit-tools", "compliance-frameworks", "privacy-screens"],
+        location: "Compliance Wing, Building Gamma",
+        imageUrl: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         isAvailable: true,
-        features: ["vr-ready", "360-cameras", "holographic-display", "gesture-control"]
+        features: ["gdpr-compliant", "sox-ready", "pci-dss", "hipaa-secure"]
       },
       {
-        name: "Focus Pod Alpha",
-        description: "Individual focus space with noise cancellation and productivity tools",
-        type: "focus-pod",
-        capacity: 1,
-        hourlyRate: "45.00",
-        amenities: ["noise-cancellation", "productivity-apps", "wellness-monitoring", "ambient-sounds"],
-        location: "Building A, Floor 1",
-        imageUrl: "https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
+        name: "Threat Intelligence Center",
+        description: "Research facility for analyzing emerging cyber threats and attack patterns",
+        type: "intelligence",
+        capacity: 10,
+        hourlyRate: "220.00",
+        amenities: ["threat-feeds", "osint-tools", "malware-analysis", "dark-web-monitoring"],
+        location: "Research Floor 3, Building Beta",
+        imageUrl: "https://images.unsplash.com/photo-1563206767-5b18f218e8de?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         isAvailable: true,
-        features: ["soundproof", "air-purification", "circadian-lighting", "health-monitoring"]
+        features: ["mitre-attack", "threat-hunting", "ioc-analysis", "attribution-tools"]
+      },
+      {
+        name: "Secure Training Room",
+        description: "Educational space for cybersecurity training and certification programs",
+        type: "training",
+        capacity: 20,
+        hourlyRate: "150.00",
+        amenities: ["training-platforms", "simulation-tools", "certification-prep", "hands-on-labs"],
+        location: "Education Wing, Building Gamma",
+        imageUrl: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+        isAvailable: true,
+        features: ["cyber-range", "ctf-platform", "virtual-labs", "certification-testing"]
       }
     ];
 
@@ -164,6 +188,8 @@ export class MemStorage implements IStorage {
     const user: User = { 
       ...insertUser, 
       id,
+      role: insertUser.role || "user",
+      preferences: insertUser.preferences || null,
       createdAt: new Date()
     };
     this.users.set(id, user);
@@ -225,6 +251,7 @@ export class MemStorage implements IStorage {
       id,
       rating: "4.8",
       aiScore: "92.5",
+      isAvailable: insertSpace.isAvailable !== undefined ? insertSpace.isAvailable : true,
       createdAt: new Date()
     };
     this.spaces.set(id, space);
@@ -253,6 +280,9 @@ export class MemStorage implements IStorage {
     const booking: Booking = { 
       ...insertBooking, 
       id,
+      status: insertBooking.status || "confirmed",
+      purpose: insertBooking.purpose || null,
+      attendeeCount: insertBooking.attendeeCount || null,
       createdAt: new Date()
     };
     this.bookings.set(id, booking);
@@ -313,7 +343,12 @@ export class MemStorage implements IStorage {
 
   async createAnalytics(insertAnalytics: InsertAnalytics): Promise<Analytics> {
     const id = this.currentAnalyticsId++;
-    const analytics: Analytics = { ...insertAnalytics, id };
+    const analytics: Analytics = { 
+      ...insertAnalytics, 
+      id,
+      avgDuration: insertAnalytics.avgDuration || null,
+      peakHours: insertAnalytics.peakHours || null
+    };
     this.analytics.set(id, analytics);
     return analytics;
   }
@@ -374,6 +409,7 @@ export class MemStorage implements IStorage {
     const recommendation: AiRecommendation = { 
       ...insertRecommendation, 
       id,
+      factors: insertRecommendation.factors || [],
       createdAt: new Date()
     };
     this.recommendations.set(id, recommendation);
@@ -412,6 +448,9 @@ export class MemStorage implements IStorage {
     const message: ChatMessage = { 
       ...insertMessage, 
       id,
+      userId: insertMessage.userId || null,
+      intent: insertMessage.intent || null,
+      confidence: insertMessage.confidence || null,
       createdAt: new Date()
     };
     this.chatMessages.set(id, message);

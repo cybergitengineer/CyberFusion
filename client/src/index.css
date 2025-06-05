@@ -106,7 +106,6 @@
   .cyber-card {
     @apply glassmorphism rounded-2xl p-6;
     @apply hover:shadow-2xl hover:shadow-cyan-400/10 transition-all duration-300;
-    @apply group;
   }
 
   .cyber-glow {
