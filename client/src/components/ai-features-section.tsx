@@ -1,75 +1,71 @@
 import { 
-  Shield, 
-  Lock, 
-  AlertTriangle, 
-  Users, 
-  Monitor, 
+  Sparkles, 
+  Headset, 
+  Calendar, 
+  MessageCircle, 
+  Mic, 
   TrendingUp,
   Code,
   Eye,
   Brain,
   Cpu,
   Zap,
-  BarChart,
-  FileCheck,
-  Search,
-  Target,
-  Database
+  BarChart
 } from "lucide-react";
 
 const features = [
   {
-    icon: Shield,
-    title: "Threat Intelligence Integration",
-    description: "AI-powered workspace matching based on threat levels, security clearances, and operational requirements.",
+    icon: Sparkles,
+    title: "Smart Recommendations",
+    description: "AI analyzes your preferences, past bookings, and team requirements to suggest perfect spaces.",
     color: "from-cyan-400 to-cyan-600",
     textColor: "text-cyan-400",
-    tech: "Threat ML Active",
+    tech: "ML Algorithm Active",
     techIcon: Code
   },
   {
-    icon: Lock,
-    title: "Zero-Trust Access Control",
-    description: "Biometric authentication, multi-factor verification, and continuous security validation for workspace access.",
+    icon: Headset,
+    title: "360° Virtual Tours",
+    description: "Immersive virtual reality previews powered by computer vision and 3D modeling.",
     color: "from-purple-500 to-purple-700",
     textColor: "text-purple-400",
-    tech: "ZTA Processing",
+    tech: "CV Processing",
     techIcon: Eye
   },
   {
-    icon: AlertTriangle,
-    title: "Incident Response Coordination",
-    description: "Automated crisis room allocation, team assembly, and resource provisioning during security incidents.",
+    icon: Calendar,
+    title: "Intelligent Booking",
+    description: "Conflict resolution, optimal scheduling, and predictive availability management.",
     color: "from-red-400 to-red-600",
     textColor: "text-red-400",
-    tech: "Response AI",
+    tech: "Neural Networks",
     techIcon: Brain
   },
   {
-    icon: Users,
-    title: "Security Operations Center",
-    description: "24/7 SOC workspace management with threat monitoring integration and analyst coordination.",
+    icon: MessageCircle,
+    title: "AI Assistant",
+    description: "24/7 intelligent support with natural language processing and contextual understanding.",
     color: "from-green-400 to-green-600",
     textColor: "text-green-400",
-    tech: "SOC Engine",
+    tech: "NLP Engine",
     techIcon: Cpu
   },
   {
-    icon: Monitor,
-    title: "Compliance Monitoring",
-    description: "Real-time workspace compliance tracking for GDPR, SOX, PCI-DSS, and HIPAA requirements.",
+    icon: Mic,
+    title: "Voice Control",
+    description: "Book spaces, check availability, and manage reservations using natural voice commands.",
     color: "from-yellow-400 to-orange-500",
     textColor: "text-yellow-400",
-    tech: "Compliance AI",
-    techIcon: FileCheck
+    tech: "Speech Recognition",
+    techIcon: Zap
   },
   {
     icon: TrendingUp,
-    title: "Security Analytics",
-    description: "Predictive threat modeling, vulnerability assessment scheduling, and security posture optimization.",
+    title: "Predictive Analytics",
+    description: "Forecast demand, optimize pricing, and predict usage patterns with advanced algorithms.",
     color: "from-indigo-400 to-blue-600",
     textColor: "text-indigo-400",
-    tech: "SecOps ML",
+    tech: "Deep Learning",
     techIcon: BarChart
   }
 ];

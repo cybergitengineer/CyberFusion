@@ -66,79 +66,79 @@ export class MemStorage implements IStorage {
   }
 
   private initializeData() {
-    // Initialize with cybersecurity workspace spaces
+    // Initialize with modern workspace spaces
     const sampleSpaces: InsertSpace[] = [
       {
-        name: "SOC Command Center",
-        description: "Security Operations Center with 24/7 monitoring capabilities and advanced threat detection",
-        type: "security-operations",
+        name: "Innovation Lab",
+        description: "Cutting-edge collaborative space with smart technology and flexible layouts",
+        type: "innovation-lab",
         capacity: 12,
-        hourlyRate: "250.00",
-        amenities: ["multi-monitor-setup", "secure-communications", "threat-intelligence", "incident-response"],
-        location: "Secure Floor 5, Building Alpha",
-        imageUrl: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+        hourlyRate: "85.00",
+        amenities: ["smart-whiteboard", "4k-displays", "wireless-presentation", "adjustable-furniture"],
+        location: "Tech Hub, Floor 5",
+        imageUrl: "https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         isAvailable: true,
-        features: ["24x7-monitoring", "zero-trust-network", "encrypted-communications", "biometric-access"]
+        features: ["voice-control", "smart-lighting", "climate-control", "noise-cancellation"]
       },
       {
-        name: "Penetration Testing Lab",
-        description: "Isolated environment for ethical hacking and vulnerability assessments",
-        type: "testing-lab",
-        capacity: 6,
-        hourlyRate: "180.00",
-        amenities: ["isolated-network", "testing-tools", "virtual-machines", "secure-sandbox"],
-        location: "Isolation Wing, Building Beta",
-        imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+        name: "Executive Boardroom",
+        description: "Premium meeting space for high-level discussions with luxury amenities",
+        type: "boardroom",
+        capacity: 16,
+        hourlyRate: "150.00",
+        amenities: ["leather-seating", "premium-av", "catering-service", "private-entrance"],
+        location: "Executive Floor, Building A",
+        imageUrl: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         isAvailable: true,
-        features: ["air-gapped", "kali-linux", "metasploit", "burp-suite"]
+        features: ["executive-amenities", "privacy-glass", "premium-finishes", "vip-service"]
       },
       {
-        name: "Incident Response War Room",
-        description: "Crisis management center for coordinating cybersecurity incident response",
-        type: "crisis-management",
-        capacity: 15,
-        hourlyRate: "300.00",
-        amenities: ["crisis-comms", "decision-support", "threat-mapping", "real-time-analytics"],
-        location: "Emergency Floor 7, Building Alpha",
-        imageUrl: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+        name: "Creative Studio",
+        description: "Open creative space with artistic tools and inspirational environment",
+        type: "creative-space",
+        capacity: 20,
+        hourlyRate: "65.00",
+        amenities: ["design-tools", "brainstorming-walls", "flexible-seating", "inspiration-boards"],
+        location: "Creative Wing, Building B",
+        imageUrl: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         isAvailable: true,
-        features: ["secure-video-conf", "threat-visualization", "encrypted-storage", "backup-power"]
+        features: ["open-layout", "natural-light", "artistic-supplies", "collaboration-zones"]
       },
       {
-        name: "Compliance Audit Suite",
-        description: "Secure meeting space for regulatory compliance reviews and audits",
-        type: "compliance",
+        name: "Focus Pod Alpha",
+        description: "Individual focus space with noise cancellation and productivity tools",
+        type: "focus-pod",
+        capacity: 1,
+        hourlyRate: "35.00",
+        amenities: ["noise-cancellation", "productivity-apps", "wellness-monitoring", "ambient-lighting"],
+        location: "Quiet Zone, Floor 3",
+        imageUrl: "https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
+        isAvailable: true,
+        features: ["soundproof", "air-purification", "circadian-lighting", "ergonomic-design"]
+      },
+      {
+        name: "VR Experience Room",
+        description: "Immersive virtual reality space for meetings and presentations",
+        type: "vr-room",
         capacity: 8,
-        hourlyRate: "200.00",
-        amenities: ["document-security", "audit-tools", "compliance-frameworks", "privacy-screens"],
-        location: "Compliance Wing, Building Gamma",
-        imageUrl: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
-        isAvailable: true,
-        features: ["gdpr-compliant", "sox-ready", "pci-dss", "hipaa-secure"]
-      },
-      {
-        name: "Threat Intelligence Center",
-        description: "Research facility for analyzing emerging cyber threats and attack patterns",
-        type: "intelligence",
-        capacity: 10,
-        hourlyRate: "220.00",
-        amenities: ["threat-feeds", "osint-tools", "malware-analysis", "dark-web-monitoring"],
-        location: "Research Floor 3, Building Beta",
+        hourlyRate: "120.00",
+        amenities: ["vr-headsets", "haptic-feedback", "spatial-audio", "motion-tracking"],
+        location: "Tech Center, Floor 4",
         imageUrl: "https://images.unsplash.com/photo-1563206767-5b18f218e8de?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         isAvailable: true,
-        features: ["mitre-attack", "threat-hunting", "ioc-analysis", "attribution-tools"]
+        features: ["vr-ready", "360-cameras", "immersive-displays", "gesture-control"]
       },
       {
-        name: "Secure Training Room",
-        description: "Educational space for cybersecurity training and certification programs",
-        type: "training",
-        capacity: 20,
-        hourlyRate: "150.00",
-        amenities: ["training-platforms", "simulation-tools", "certification-prep", "hands-on-labs"],
-        location: "Education Wing, Building Gamma",
+        name: "Training Center Pro",
+        description: "Professional training facility with modern learning technologies",
+        type: "training-room",
+        capacity: 25,
+        hourlyRate: "95.00",
+        amenities: ["presentation-tech", "interactive-displays", "recording-capability", "breakout-areas"],
+        location: "Education Wing, Building C",
         imageUrl: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
         isAvailable: true,
-        features: ["cyber-range", "ctf-platform", "virtual-labs", "certification-testing"]
+        features: ["learning-management", "digital-whiteboard", "video-conferencing", "modular-layout"]
       }
     ];
 
